@@ -1,4 +1,13 @@
-## Hi there 👋
+## Estudiante de Robótica
+Desde los 13 años en el colegio Eduardo Blanco.
+
+## Estoy aprendiendo...
+Actualmente estoy aprendiendo como programar un carro, cuales son sus componentes, como se conectan, sus funciones y la en la parte 3D estoy realizando el chasis.
+
+## Puedes preguntarme sobre...
+-Robótica
+-Arduino
+-Componentes Electronicos
 
 <!--
 **soyvaleart/soyvaleart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
